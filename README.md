@@ -1,4 +1,4 @@
-# Digital File Storage and Transfer Estimator
+# Storage Estimator - Main Version
 
 ## Purpose
 Calculates total storage (MB and GB) and ideal transfer time (seconds and minutes) based on file count, file size, and upload speed.
